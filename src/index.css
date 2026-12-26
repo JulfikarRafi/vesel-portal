@@ -1,0 +1,17 @@
+@import "tailwindcss";
+
+@theme {
+  --color-vesel-dark: #03070e;
+  --color-vesel-navy: #0c192c;
+  --color-vesel-orange: #f97316;
+  --color-vesel-coral: #e16a6a;
+  --color-vesel-blue: #2b507e;
+}
+
+body {
+  background-color: #03070e;
+  color: #f8fafc;
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  margin: 0;
+  overflow-x: hidden;
+}
